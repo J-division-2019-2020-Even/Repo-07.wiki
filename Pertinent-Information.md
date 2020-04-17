@@ -16,6 +16,10 @@ There are several ways to measure the diameter by simple devices through human a
 
 [https://youtu.be/ugU-5SBxWZY](https://youtu.be/ugU-5SBxWZY)
 
+3.**Potentiometer**. The principle of a potentiometer is that the potential dropped across a segment of a wire of uniform cross-section carrying a constant current is directly proportional to its length. The potentiometer is a simple device used to measure the electrical potentials (or compare the e.m.f of a cell).
+
+[https://www.youtube.com/watch?v=Cor5ZfLcAHk](https://www.youtube.com/watch?v=Cor5ZfLcAHk)
+
 Though these two instruments measure diameter they cannot be used on a large scale like recycling plants. So our motive is to design a fully fledged mechanical instrument which can be appropriate to be used in the plant
 
 
