@@ -14,9 +14,9 @@
 
 ## Bill of Materials
 
-***
 
 |__Si No__|__Material__|__Specifications__|__Quantity__|
+|---|---|---|---|
 |1|Acrylic Sheet|5mm |60cmx60cm|
 |2|DC Motor|5V 10rpm|1|
 |3|M3 Nuts & Bolts|3mm, 2,1/2 inch|16|
