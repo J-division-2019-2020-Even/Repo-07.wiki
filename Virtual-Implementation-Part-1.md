@@ -10,7 +10,7 @@
 
 ## Flowchart
 
-
+![](https://github.com/J-division-2019-2020-Even/Repo-07/blob/master/FLOWCHART%20part%201.png)
 
 ## Bill of Materials
 
