@@ -21,7 +21,7 @@
 |4|Acrylic|5mm||
 |5|Acrylic|2mm||
 |6|Limit Switch|5V|1|
-|6|Potentiometer|5V|1|
+|7|Potentiometer|5V|1|
 
 
 
